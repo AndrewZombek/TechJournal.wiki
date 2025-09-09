@@ -1,0 +1,3 @@
+In this lab, we start by opening command prompt. Then we run the command: ipconfig /all . Then we find the IP address of the default gateway. Record that and then we go to wire shark and record on wire shark and see what wire shark records when you run the ping of that default gateway address. Find the source and destination of both the request and response and record. Then we pinged www.timeslive.co.za and recorded the IPv4 address of it and recorded the ping with wire shark and we saw that the source of the ping is the same as earlier but the destination is different. 
+Commands: ipconfig /all  &    ping ______
+Problems: finding physical address and understanding the NIC of the computer.
