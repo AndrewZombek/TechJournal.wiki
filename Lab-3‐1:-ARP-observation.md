@@ -24,11 +24,6 @@ PC1 saves the IP-to-MAC mapping in its ARP table for future use.
 
 Now it can send packets directly to that MAC address.
 ## OSI Model
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Layer | Name | Function (Simple Explanation)
--- | -- | --
 7 | Application | Where the user interacts with the network (e.g. web browsers, email).
 6 | Presentation | Translates data so apps can understand it (e.g. encryption, file formats like JPEG or MP4).
 5 | Session | Manages sessions or conversations (starts, keeps, ends a connection).
@@ -36,10 +31,6 @@ Layer | Name | Function (Simple Explanation)
 3 | Network | Determines the best path to send data. Uses IP addresses (e.g. routers, IP).
 2 | Data Link | Moves data between devices on the same network. Uses MAC addresses.
 1 | Physical | The actual hardware — cables, switches, electrical signals, etc.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## Commands: 
 arp -a     ping_____
