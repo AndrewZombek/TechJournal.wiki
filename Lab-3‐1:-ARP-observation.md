@@ -24,13 +24,13 @@ PC1 saves the IP-to-MAC mapping in its ARP table for future use.
 
 Now it can send packets directly to that MAC address.
 ## OSI Model
-7 | Application | Where the user interacts with the network (e.g. web browsers, email).
-6 | Presentation | Translates data so apps can understand it (e.g. encryption, file formats like JPEG or MP4).
-5 | Session | Manages sessions or conversations (starts, keeps, ends a connection).
-4 | Transport | Ensures reliable delivery of data (e.g. TCP/UDP). Breaks data into segments.
-3 | Network | Determines the best path to send data. Uses IP addresses (e.g. routers, IP).
-2 | Data Link | Moves data between devices on the same network. Uses MAC addresses.
-1 | Physical | The actual hardware — cables, switches, electrical signals, etc.
++ 7 | Application | Where the user interacts with the network (e.g. web browsers, email).
++ 6 | Presentation | Translates data so apps can understand it (e.g. encryption, file formats like JPEG or MP4).
++ 5 | Session | Manages sessions or conversations (starts, keeps, ends a connection).
++ 4 | Transport | Ensures reliable delivery of data (e.g. TCP/UDP). Breaks data into segments.
++ 3 | Network | Determines the best path to send data. Uses IP addresses (e.g. routers, IP).
++ 2 | Data Link | Moves data between devices on the same network. Uses MAC addresses.
++ 1 | Physical | The actual hardware — cables, switches, electrical signals, etc.
 
 ## Commands: 
 arp -a     ping_____
