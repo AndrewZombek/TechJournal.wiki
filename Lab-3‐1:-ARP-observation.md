@@ -23,4 +23,5 @@ Update ARP Table:
 PC1 saves the IP-to-MAC mapping in its ARP table for future use.
 
 Now it can send packets directly to that MAC address.
-Commands: arp -a     ping_____
+
+## Commands: arp -a     ping_____
