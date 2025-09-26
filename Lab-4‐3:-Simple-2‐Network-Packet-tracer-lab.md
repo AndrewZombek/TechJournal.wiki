@@ -1,0 +1,3 @@
+We start in Packet tracer making a system. With router, computer, switches and a server. Then we give the switches IP addresses, subnet masks, and NET addresses. Then we ping from laptop to server. Then we simulate a web lookup of the servers IP address. Then we see the outboard data of the lookup. Then we learn how to save the addresses when turning off the router. 
+## Tips
+Don't copy paste, just type it into the laptops systems. 
