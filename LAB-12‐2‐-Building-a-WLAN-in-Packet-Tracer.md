@@ -1,0 +1,2 @@
+We started by configuring all the laptops, the wireless and wired routers, and the web server. Then we set up the Wireless router and went into the laptops and did the PC WIRELESS and set it up so it connected to the wireless router. then simply connected the web server to the routers and we were able to use the web browser on the laptops by putting the IP of the web browser into the laptop URL. 
+[LAB 12-2- Building a WLAN in Packet Tracer.docx](https://github.com/user-attachments/files/23613262/LAB.12-2-.Building.a.WLAN.in.Packet.Tracer.docx)
